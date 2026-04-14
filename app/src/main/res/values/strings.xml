@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">AutoComplete</string>
+    <string-array name="names_array">
+        <item>Artur </item>
+        <item>Michał</item>
+        <item>Ernest</item>
+        <item>Bartek</item>
+        <item>Zosiek</item>
+        <item>Kuba</item>
+        <item>Błażej</item>
+        <item>Wacław</item>
+        <item>Henryk</item>
+        <item>Stanisław</item>
+        <item>Mateusz</item>
+        <item>Jeremi</item>
+        <item>Józef</item>
+        <item>Mikołaj</item>
+        <item>Kacper</item>
+        <item>Tomasz</item>
+    </string-array>
+</resources>
